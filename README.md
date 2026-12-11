@@ -1,6 +1,8 @@
 # Nexus — librería y coworking universitario
 
-Aplicación académica construida desde cero para cubrir las actividades 2 y 3. Next.js App Router, React, TypeScript, PostgreSQL, Auth0 con Google y cinco idiomas.
+Aplicación universitaria de librería y coworking desarrollada con Next.js App Router, React, TypeScript, PostgreSQL y Auth0 con Google, disponible en cinco idiomas.
+
+Aplicación desplegada: https://act3-web-eight.vercel.app/es
 
 ## Arranque
 
@@ -55,7 +57,7 @@ Para comprobar ISR usa producción (`build` y `start`), no el servidor de desarr
 4. Añade en Auth0 ese origen a Allowed Logout URLs y Allowed Web Origins, y `https://TU-DOMINIO/auth/callback` a Allowed Callback URLs.
 5. Despliega y verifica inicio/cierre de sesión, compras y reservas desde la URL pública.
 
-No incluyas `.env.local` ni credenciales en Git o en el ZIP. No se ha realizado un despliegue desde este entorno: requiere las cuentas del autor.
+No incluyas `.env.local` ni credenciales en Git o en el ZIP.
 
 ## Arquitectura y entrega
 
